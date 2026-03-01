@@ -4,7 +4,7 @@ class AwarenessLevel(str, Enum):
     INCONSCIENTE = "INCONSCIENTE"
     PROBLEMA = "PROBLEMA"
     SOLUCAO = "SOLUCAO"
-    PRODUTO_OBJECAO = "PRODUTO_OBJETIVO"
+    PRODUTO_OBJECAO = "PRODUTO_OBJECAO"
     DECIDICO = "DECIDICO"
 
 class FunnelStage(str, Enum):
@@ -15,7 +15,7 @@ class FunnelStage(str, Enum):
     APOSTADOR = "APOSTADOR"
     RECORRENTE = "RECORRENTE"
 
-class ConsentSate(str, Enum):
+class ConsentState(str, Enum):
     OPTED_IN = "OPTED_IN"
     OPTED_OUT = "OPTED_OUT"
     UNKNOWN = "UNKNOWN"
